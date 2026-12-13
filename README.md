@@ -15,7 +15,6 @@ A simple, multi-threaded downloader written in C++.
 4. Choose where to save the file and click **"开始下载"** (Start Download).
 
 ## ⚠️ Note
-Because it is an unsigned personal project, Windows Defender or antivirus software might flag it as a false positive. You can safely ignore it or build from the source code.
-[👉 点击这里下载最新版 (v1.1.1 Beta)](https://github.com/MrK7891/downloader-5252/releases/latest)
+Because it is an unsigned personal project, Windows Defender or antivirus software might flag it as a false positive.
 ---
 *Built with Dev-C++ / MinGW 4.9.2*
